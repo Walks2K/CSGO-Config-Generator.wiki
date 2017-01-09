@@ -1,0 +1,2 @@
+# Path for CSGO
+A problem some people might run into is if their CSGO is installed in a different place than the usual steamapps on the C: drive. If you wish to change it then find where your CFG folder is and copy the path and enter it into the console after you have chose to set the path on the main menu.
